@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el Número</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Adivina el Número</h1>
+        <p>Intenta adivinar un número entre 1 y 100</p>
+        
+        <div class="game-info">
+            <p>Intentos restantes: <span id="intentos">10</span></p>
+            <p>Números probados: <span id="probados">Ninguno</span></p>
+        </div>
+
+        <div class="input-section">
+            <input type="number" id="numeroInput" min="1" max="100" placeholder="Ingresa tu número">
+            <button id="adivinarBtn">Adivinar</button>
+        </div>
+
+        <div id="mensaje" class="mensaje"></div>
+
+        <button id="reiniciarBtn" class="hidden">Jugar de Nuevo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
